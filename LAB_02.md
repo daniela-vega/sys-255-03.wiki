@@ -1,0 +1,1 @@
+* Anytime you have a new system that needs to join the domain, it needs to refer to the domain’s DNS server. 
