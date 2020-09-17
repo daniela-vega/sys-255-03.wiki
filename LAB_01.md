@@ -3,6 +3,17 @@ I'm simply going to be writing down the things that I want to really focus on an
 ***
 
 Lab 01
+
+* Network Configuration 
+* > To find the network configuration window:
+* >> Go to the Control Panel
+* >> Network and Internet Link
+* >> Network and Sharing Center
+* >> Local Area Connection > Properties
+* >> Select the Internet Protocol Version 4 (TCP/IPv4) > Properties
+
+***
+
 * Commands
 * > whoami: will tell you the current domain and username
 * > hostname: will tell you the hostname
