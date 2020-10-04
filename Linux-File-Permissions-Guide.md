@@ -74,7 +74,6 @@ group: r
 other: 
 
 chmod u+rwz,g+r,o-rwx
-in octal: 
 
-chmod 740
+in octal: chmod 740
 
