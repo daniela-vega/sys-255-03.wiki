@@ -62,3 +62,19 @@ chmod o-r
 
 chmod o-r * = the asterisk basically means that every file in the specific directory the user is in will have the read permission removed.
 
+chmod 600 filename.txt
+> What does the 600 mean?
+
+read     r   100   4
+write    w   010   2
+execute  x   001   1
+
+user: rwx
+group: r
+other: 
+
+chmod u+rwz,g+r,o-rwx
+in octal: 
+
+chmod 740
+
