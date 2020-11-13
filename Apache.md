@@ -8,7 +8,7 @@ Install httpd using the following command:
 
 To add a port to your firewall you can use the following command (for this example we're going to be adding port 80):
 
-* > firewall-cmd --permanent --add-port=port80/tcp
+* > firewall-cmd --permanent --add-port=80/tcp
 
 * >> Don't forget to reload the firewall after your done. Don't forget the permanent tag!!
 
